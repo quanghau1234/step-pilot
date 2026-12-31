@@ -1,0 +1,13 @@
+{
+  "id": "step-pilot",
+  "name": "Step Pilot",
+  "description": "Computer control for Step Code: Step 5 sees your screen and operates mouse, keyboard and apps through a local MCP server, with per-action confirmation for risky steps.",
+  "version": "0.1.0",
+  "skills": ["skills"],
+  "mcpServers": {
+    "step-pilot": {
+      "command": "python3",
+      "args": ["server/pilot_mcp.py"]
+    }
+  }
+}
